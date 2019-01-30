@@ -6,3 +6,22 @@ Becomes:
 
 ![Part 0](https://github.com/drochecsp2017/CSCI4966/blob/master/images/lab3_math.png)
 
+
+***
+
+
+> $\begin{bmatrix} 
+>
+> 1 &  1 & -1 & -1 \\\\
+>
+> 1 & -1 & -1 &  1 \\\\
+>
+> 1 & -1 &  1 & -1 \\\\
+>
+> 1 &  1 &  1 &  1
+>
+> \end{bmatrix}$
+
+Becomes: 
+
+![Part 0](https://github.com/drochecsp2017/CSCI4966/blob/master/images/lab3_math2.png)
